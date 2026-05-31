@@ -1,0 +1,21 @@
+code,name,building,establishedYear
+CS,Computer Science,A,2000
+IT,Information Tech,B,2005
+ECE,Electronics,C,1998
+ME,Mechanical,D,1995
+EE,Electrical,E,1997
+CIVIL,Civil,F,1996
+BIO,Biotech,G,2002
+CHEM,Chemical,H,2001
+MATH,Mathematics,I,1990
+PHY,Physics,J,1989
+AI,Artificial Intelligence,K,2020
+DS,Data Science,L,2021
+MBA,Management,M,1993
+LAW,Law,N,1994
+ART,Arts,O,1985
+ENG,English,P,1987
+MED,Medical,Q,1992
+PHARMA,Pharmacy,R,1999
+AGRI,Agriculture,S,2003
+ENV,Environment,T,2004

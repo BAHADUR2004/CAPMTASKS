@@ -1,0 +1,45 @@
+### ----------------------------------
+### 1. GET courses filtered by department
+### ----------------------------------
+GET http://localhost:4004/odata/v4/university/Courses?$filter=departmentCode eq 'CS'
+
+
+### ----------------------------------
+### 2. GET students with CGPA > 8
+### ----------------------------------
+GET http://localhost:4004/odata/v4/university/Students?$filter=cgpa gt 8
+
+
+### ----------------------------------
+### 3. POST new enrollment (link student + course)
+### ----------------------------------
+POST http://localhost:4004/odata/v4/university/Enrollments
+Content-Type: application/json
+
+{
+  "student_ID": "33333333-3333-3333-3333-333333333333",
+  "courseCode": "CS101"
+}
+
+
+### ----------------------------------
+### 4. GET enrollments for a specific student
+### ----------------------------------
+GET http://localhost:4004/odata/v4/university/Enrollments?$filter=student_ID eq '33333333-3333-3333-3333-333333333333'
+
+
+### ----------------------------------
+### 5. GET available courses (capacity check)
+### ----------------------------------
+GET http://localhost:4004/odata/v4/university/Courses?$filter=currentEnrolled lt maxStudents
+
+
+### ----------------------------------
+### 6. PATCH enrollment (update grade)
+### ----------------------------------
+PATCH http://localhost:4004/odata/v4/university/Enrollments(student_ID='33333333-3333-3333-3333-333333333333',courseCode='CS101')
+Content-Type: application/json
+
+{
+  "grade": "A"
+}
