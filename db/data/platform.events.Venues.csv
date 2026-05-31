@@ -1,0 +1,4 @@
+ID,name,address,city,capacity,type,amenities,hourlyRate,contactPerson,phone,isActive
+1,Grand Hall,MG Road,Bangalore,300,Auditorium,WiFi,5000,Rajesh,9876543210,true
+2,Tech Park Hall,HITECH City,Hyderabad,200,ConferenceHall,Projector,4000,Anil,9123456780,true
+3,Open Arena,Beach Road,Chennai,500,Outdoor,SoundSystem,6000,Kumar,9988776655,true

@@ -1,0 +1,60 @@
+### 1. Get All Events
+GET http://localhost:4004/odata/v4/event/Events
+
+
+### 2. Get Published Events (sorted)
+GET http://localhost:4004/odata/v4/event/Events?$filter=status eq 'Published'&$orderby=startDate
+
+
+### 3. Get Events by Type (Workshop)
+GET http://localhost:4004/odata/v4/event/Events?$filter=eventType eq 'Workshop'
+
+
+### 4. Get All Venues
+GET http://localhost:4004/odata/v4/event/Venues
+
+
+### 5. Get All Speakers
+GET http://localhost:4004/odata/v4/event/Speakers
+
+
+### 6. Get Speakers by Rating (High → Low)
+GET http://localhost:4004/odata/v4/event/Speakers?$orderby=rating desc
+
+
+### 7. Get All Registrations
+GET http://localhost:4004/odata/v4/event/Registrations
+
+
+### 8. Get Registrations for Event (event_ID = 1)
+GET http://localhost:4004/odata/v4/event/Registrations?$filter=event_ID eq 1
+
+
+### 9. Get Event Speakers
+GET http://localhost:4004/odata/v4/event/EventSpeakers
+
+
+### 10. Get Feedback
+GET http://localhost:4004/odata/v4/event/Feedback
+
+
+### 11. Create New Registration
+POST http://localhost:4004/odata/v4/event/Registrations
+Content-Type: application/json
+
+{
+  "attendeeName": "Test User",
+  "attendeeEmail": "test@mail.com",
+  "attendeePhone": "9000000000",
+  "ticketType": "General",
+  "amountPaid": 1000
+}
+
+
+### 12. Update Registration Status
+PATCH http://localhost:4004/odata/v4/event/Registrations(1)
+Content-Type: application/json
+
+{
+  "status": "Cancelled"
+}

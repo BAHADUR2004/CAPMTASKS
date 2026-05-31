@@ -1,0 +1,4 @@
+ID,event_ID,attendeeName,attendeeEmail,attendeePhone,company,ticketType,registrationDate,status,amountPaid,paymentId
+1,1,Rahul,rahul@mail.com,9000000001,TCS,General,2024-05-20,Confirmed,2000,PAY1
+2,1,Kiran,kiran@mail.com,9000000002,Wipro,VIP,2024-05-21,Confirmed,3000,PAY2
+3,2,Pooja,pooja@mail.com,9000000003,Infosys,Student,2024-05-22,Confirmed,1000,PAY3

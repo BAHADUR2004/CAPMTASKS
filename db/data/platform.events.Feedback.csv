@@ -1,0 +1,4 @@
+ID,event_ID,attendeeEmail,overallRating,contentRating,venueRating,speakerRating,comment,submittedAt
+1,1,rahul@mail.com,5,5,4,5,Excellent,2024-06-01
+2,2,pooja@mail.com,4,4,4,4,Good,2024-06-05
+3,4,sita@mail.com,5,5,5,5,Great experience,2024-06-15

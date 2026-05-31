@@ -1,0 +1,7 @@
+event_ID,speaker_ID,topic,sessionTime,sessionDuration,roomNumber
+1,1,Future of AI,11:00,60,A1
+1,2,Cloud AI,12:00,45,A2
+2,2,Cloud Basics,10:00,60,B1
+2,5,DevOps Intro,11:30,45,B2
+3,3,JS Deep Dive,11:00,60,C1
+4,4,Startup Growth,17:00,90,D1

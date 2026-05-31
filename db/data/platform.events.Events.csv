@@ -1,0 +1,5 @@
+ID,title,description,eventType,venue_ID,startDate,endDate,startTime,endTime,maxAttendees,registeredCount,ticketPrice,status,organizerName,organizerEmail,tags
+1,AI Conference,AI Trends,Conference,1,2024-06-01,2024-06-01,10:00,17:00,200,50,2000,Published,Ravi,ravi@mail.com,AI
+2,Cloud Workshop,Cloud Basics,Workshop,2,2024-06-05,2024-06-05,09:00,15:00,100,30,1500,Published,Suresh,suresh@mail.com,Cloud
+3,JS Seminar,JavaScript,Seminar,3,2024-06-10,2024-06-10,11:00,14:00,150,20,1000,Draft,Amit,amit@mail.com,JS
+4,Startup Meetup,Startup Growth,Meetup,1,2024-06-15,2024-06-15,16:00,19:00,250,80,500,Ongoing,Neha,neha@mail.com,Startup

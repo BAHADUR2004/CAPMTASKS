@@ -1,0 +1,6 @@
+ID,name,email,phone,bio,company,designation,expertise,photoUrl,rating,totalTalks,isActive
+1,Ravi,ravi@mail.com,9876543210,AI Expert,TCS,Architect,AI,url1,5,20,true
+2,Suresh,suresh@mail.com,9123456780,Cloud Expert,Infosys,Engineer,Cloud,url2,4,15,true
+3,Amit,amit@mail.com,9988776655,JS Dev,Wipro,Developer,JavaScript,url3,3,10,true
+4,Neha,neha@mail.com,9870001111,Startup Mentor,StartupX,CEO,Business,url4,5,25,true
+5,John,john@mail.com,9001112222,DevOps Expert,IBM,Manager,DevOps,url5,4,18,true
