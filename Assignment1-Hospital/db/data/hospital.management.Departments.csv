@@ -1,0 +1,6 @@
+
+ID,name,floor,head,capacity,phone,isActive
+1,Cardiology,1,Dr. Ravi,50,1234567890,true
+2,Neurology,2,Dr. Kumar,40,1234567891,true
+3,Orthopedics,3,Dr. Rao,30,1234567892,true
+4,Pediatrics,4,Dr. Mehta,20,1234567893,true

@@ -1,0 +1,4 @@
+ID,firstName,lastName,specialization,qualification,experience,fee,department_ID,phone,email,availableDays,isActive
+1,Ravi,Kumar,Cardiology,MD,10,500,1,9999999991,ravi@mail.com,Mon,true
+2,Anil,Sharma,Neurology,MBBS,8,400,2,9999999992,anil@mail.com,Wed,true
+3,Raj,Rao,Orthopedics,MS,12,600,3,9999999993,raj@mail.com,Thu,true

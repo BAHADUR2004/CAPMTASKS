@@ -1,0 +1,3 @@
+ID,firstName,lastName,dateOfBirth,gender,bloodGroup,phone,email,address,emergencyContact,registrationDate
+1,John,Doe,1990-01-01,Male,APlus,8888888881,john@mail.com,Bangalore,7777777771,2024-01-01
+2,Alice,Smith,1995-05-05,Female,BPlus,8888888882,alice@mail.com,Bangalore,7777777772,2024-01-02

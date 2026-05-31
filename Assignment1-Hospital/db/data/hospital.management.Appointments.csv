@@ -1,0 +1,3 @@
+ID,patient_ID,doctor_ID,appointmentDate,appointmentTime,status,reason,notes,fee
+1,1,1,2024-06-01,10:00,Scheduled,Fever,None,500
+2,2,2,2024-06-02,11:00,Scheduled,Headache,None,400
