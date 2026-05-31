@@ -1,4 +1,4 @@
-using { platform.events as db } from '../db/schema.cds';
+using { platform.events as db } from '../eventasss/db/schema';
 
 service EventService {
 
