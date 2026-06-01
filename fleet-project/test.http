@@ -1,0 +1,34 @@
+### Get All Vehicles
+GET http://localhost:4004/odata/v4/logistics/Vehicles
+
+
+### Get Available Vehicles
+GET http://localhost:4004/odata/v4/logistics/Vehicles?$filter=status eq 'Available'
+
+
+### Get Drivers
+GET http://localhost:4004/odata/v4/logistics/Drivers
+
+
+### Sort Drivers
+GET http://localhost:4004/odata/v4/logistics/Drivers?$orderby=rating desc
+
+
+### Get Customers
+GET http://localhost:4004/odata/v4/logistics/Customers
+
+
+### Get Shipments
+GET http://localhost:4004/odata/v4/logistics/Shipments
+
+
+### Get InTransit Shipments
+GET http://localhost:4004/odata/v4/logistics/Shipments?$filter=status eq 'InTransit'
+
+
+### Get Routes
+GET http://localhost:4004/odata/v4/logistics/Routes?$filter=fromCity eq 'Bangalore' and toCity eq 'Hyderabad'
+
+
+### Get Service Records
+GET http://localhost:4004/odata/v4/logistics/ServiceRecords

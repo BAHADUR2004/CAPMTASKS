@@ -1,0 +1,9 @@
+ID,trackingNumber,status,paymentStatus,charges
+1,TRK-1001,Booked,Pending,500
+2,TRK-1002,InTransit,Pending,700
+3,TRK-1003,Delivered,Paid,1200
+4,TRK-1004,OutForDelivery,COD,900
+5,TRK-1005,Booked,Pending,400
+6,TRK-1006,InTransit,Pending,650
+7,TRK-1007,Delivered,Paid,1100
+8,TRK-1008,Booked,Pending,300

@@ -1,0 +1,7 @@
+
+ID,registrationNumber,type,fuelType,status,mileage
+1,KA01AB1234,Bike,Petrol,Available,15000
+2,KA02CD5678,Van,Diesel,OnTrip,30000
+3,KA03EF9012,Truck,Diesel,Available,50000
+4,KA04GH3456,Bike,Electric,Maintenance,10000
+5,KA05IJ7890,Van,CNG,Available,2000

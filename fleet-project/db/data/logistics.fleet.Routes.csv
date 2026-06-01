@@ -1,0 +1,6 @@
+ID,fromCity,toCity,distance
+1,Bangalore,Hyderabad,570
+2,Hyderabad,Chennai,630
+3,Chennai,Mumbai,1330
+4,Mumbai,Bangalore,980
+5,Bangalore,Chennai,350
