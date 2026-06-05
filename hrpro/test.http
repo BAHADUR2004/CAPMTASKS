@@ -1,0 +1,17 @@
+### Departments
+GET http://localhost:40591/odata/v4/hr/Departments
+
+###
+
+### Employees
+GET http://localhost:40591/odata/v4/hr/Employees
+
+###
+
+### Projects
+GET http://localhost:40591/odata/v4/hr/Projects
+
+###
+
+### Expand (IMPORTANT)
+GET http://localhost:40591/odata/v4/hr/Employees?$expand=department,assignments
