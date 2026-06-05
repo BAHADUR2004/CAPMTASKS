@@ -1,0 +1,96 @@
+### 1. Service Index
+GET http://localhost:4004
+
+
+### 2. Get All Books
+GET http://localhost:4004/catalog/Books
+
+
+### 3. Get Single Book (use actual ID if needed)
+GET http://localhost:4004/catalog/Books(b1000001-0000-0000-0000-000000000005)
+
+
+### 4. Get All Authors
+GET http://localhost:4004/catalog/Authors
+
+
+### 5. Books with Author (EXPAND 🔥)
+GET http://localhost:4004/catalog/Books?$expand=author
+
+
+### 6. Authors with Books (EXPAND 🔥)
+GET http://localhost:4004/catalog/Authors?$expand=books
+
+
+### 7. Filter Books by Genre
+GET http://localhost:4004/catalog/Books?$filter=genre eq 'Fantasy'
+
+
+### 8. Sort Books by Price (Descending)
+GET http://localhost:4004/catalog/Books?$orderby=price desc
+
+
+### 9. Top 3 Books
+GET http://localhost:4004/catalog/Books?$top=3
+
+
+### 10. Metadata
+GET http://localhost:4004/catalog/$metadata
+
+
+### 11. Create Review (POST ✅)
+
+
+POST http://localhost:4004/catalog/Reviews
+Content-Type: application/json
+
+{
+  "book_ID": "6e590bf5-dea6-4ebb-a61d-8c03ab6c8fb3",
+  "reviewer": "Sarath",
+  "rating": 5,
+  "comment": "Excellent book",
+  "reviewDate": "2023-06-01"
+}
+
+### 1. Try to access hidden field (email)
+GET http://localhost:4004/catalog/Authors?$select=name,email
+
+
+### 2. Try to create a new Book (should fail ✅)
+POST http://localhost:4004/catalog/Books
+Content-Type: application/json
+
+{
+  "title": "New Book",
+  "price": 15.99
+}
+
+
+
+POST http://localhost:4004/admin/Authors
+Content-Type: application/json
+
+{
+  "name": "Dan Brown",
+  "country": "USA",
+  "email": "dan@example.com"
+}
+
+
+
+POST http://localhost:4004/admin/Books
+Content-Type: application/json
+
+{
+  "title": "The Da Vinci Code",
+  "genre": "Thriller",
+  "price": 499.99,
+  "stock": 100,
+  "rating": 4.5,
+  "publishDate": "2003-03-18",
+  "isbn": "1234567890123",
+  
+}
+
+
+
